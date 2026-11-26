@@ -28,6 +28,12 @@ The text and program were authored in the recorded OpenCode session. Competitor 
 
 The scorer, fixed house texts, and development ladder are sealed. Public ranks and scores are withheld during blind rounds, so local execution tests establish format and determinism only. They establish no official judge score or lead over another entry.
 
+### Editorial review
+
+Groq (`openai/gpt-oss-120b`) and Gemini (`gemini-3.8-flash`) approved the exact 461-character text in independent comparisons with the A/B order reversed. Two alternative edits were tested; their preferences did not consistently support replacing the original text, so the baseline was retained. These are editorial opinions, not official make.fun scores or predictions of a win.
+
+Mistral approval remains unavailable: the models accessible through the configured API key did not match the official pricing table, and the listed Mistral Large 4 model names returned HTTP 404. No unpriced replacement was called. The requested approval from all three providers has not been obtained. Local review requests, responses, token usage, and validation evidence are retained in the ignored `.makefun-kit/` directory.
+
 Licensed under MIT. Prepared locally; submission status is reported separately from the source.
 
 ---
