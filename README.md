@@ -30,9 +30,13 @@ The scorer, fixed house texts, and development ladder are sealed. Public ranks a
 
 ### Editorial review
 
-Groq (`openai/gpt-oss-120b`) and Gemini (`gemini-3.8-flash`) approved the exact 461-character text in independent comparisons with the A/B order reversed. Two alternative edits were tested; their preferences did not consistently support replacing the original text, so the baseline was retained. These are editorial opinions, not official make.fun scores or predictions of a win.
+The text was revised using independent, directly requested 0–100 literary critiques from Groq (`openai/gpt-oss-120b`) and Google Gemini. The starting artifact scored 83 and 92 respectively. Complete written critiques and specific defects were read before each revision. Edits focused on the explanatory opening, the clarity of the hinge photograph, and the connection between the reader's help and the father's reaction. Regressing candidates were not promoted.
 
-Mistral approval remains unavailable: the models accessible through the configured API key did not match the official pricing table, and the listed Mistral Large 4 model names returned HTTP 404. No unpriced replacement was called. The requested approval from all three providers has not been obtained. Local review requests, responses, token usage, and validation evidence are retained in the ignored `.makefun-kit/` directory.
+After four focused mutation passes, the retained text contains 437 Unicode code points and UTF-8 bytes. Its Groq score is 90/100 and Gemini score is 92/100. The fourth mutation regressed and was discarded; the third is the best supported checkpoint. Groq's 90 does **not** exceed the workspace's strict greater-than-90 threshold. These scores do not establish full readiness or a lead over the hidden competition field.
+
+These are subjective editorial opinions, not official make.fun scores or predictions of a win. The Google request used the provider-listed `gemini-3.8-flash` API ID; the response reported `modelVersion` as `3.1-flash-lite-05-2026`. Both identities are retained in the evidence. Comparisons require matching requested and returned model fields; no capability or architecture is inferred from the request label.
+
+Mistral approval remains unavailable: the models accessible through the configured API key did not match the latest official pricing table, and the listed Mistral Large 4 model names returned HTTP 404. The workspace requires listed models and a Mistral critique; no unpriced replacement was called and no missing review was treated as passing. This is a workspace completion blocker, not a claim that make.fun rejected an entry. Local review requests, responses, token usage, and validation evidence are retained in the ignored `.makefun-kit/` directory.
 
 Licensed under MIT. Prepared locally; submission status is reported separately from the source.
 
